@@ -21,6 +21,6 @@ Questions are loaded from a JSON file and displayed dynamically.
 
 Practice working with APIs (JSON), asynchronous JavaScript, and DOM manipulation.
 
-🌐 Live Demo
+## 🌐 Live Demo
 
 👉 (https://mohamed-abdalla-dev.github.io/Quiz-Application/)
