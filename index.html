@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="./main.css" />
+    <link rel="shortcut icon" href="#" />
+  </head>
+  <body>
+    <div class="quiz-app">
+      <div class="quiz-info">
+        <div class="category">category: <span>HTML || CSS || JS</span></div>
+        <div class="count">Question Count: <span></span></div>
+      </div>
+      <div class="quiz-area"></div>
+      <div class="answers-area"></div>
+      <button class="submit-btn">Submit Answer</button>
+      <div class="bullets">
+        <div class="spans"></div>
+        <div class="count-down"></div>
+      </div>
+      <div class="results"></div>
+    </div>
+    <audio id="good" src="./audio/sounds_good.mp3" preload="auto"></audio>
+    <audio id="bad" src="./audio/sounds_bad.mp3" preload="auto"></audio>
+    <audio id="won" src="./audio/sounds_success.mp3" preload="auto"></audio>
+    <audio id="failed" src="./audio/sounds_failed.mp3" preload="auto"></audio>
+    <script src="./main.js"></script>
+  </body>
+</html>

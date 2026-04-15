@@ -1,0 +1,92 @@
+[
+  {
+    "title": "What dose HTML stand for?",
+    "answers": [
+      "Hyper Tool Multi Language",
+      "Hyper Links text Mark Language",
+      "Home Tool Markup Language",
+      "Hyper Text Markup Language"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "title": "Which language is used for styling web pages?",
+    "answers": ["HTML", "JQuery", "CSS", "XML"],
+    "correctIndex": 2
+  },
+  {
+    "title": "Wich is not a JavaScript Framework?",
+    "answers": ["React", "Anguler", "Vue", "Django"],
+    "correctIndex": 3
+  },
+  {
+    "title": "Wich company developed JavaScript?",
+    "answers": ["Microsoft", "Netscape", "Google", "Apple"],
+    "correctIndex": 1
+  },
+  {
+    "title": "Inside Wich HTML element do we put JavaScript?",
+    "answers": ["<script>", "<js>", "<javascript>", "<code>"],
+    "correctIndex": 0
+  },
+  {
+    "title": "Wich HTML element is used for the largest heading?",
+    "answers": ["<h6>", "<heading>", "<h1>", "<head>"],
+    "correctIndex": 2
+  },
+  {
+    "title": "Which tag is used to create a link in HTML?",
+    "answers": ["<a>", "<link>", "<href>", "<url>"],
+    "correctIndex": 0
+  },
+  {
+    "title": "Which property is used to change text color in CSS?",
+    "answers": ["font-color", "text-color", "color", "background-color"],
+    "correctIndex": 2
+  },
+  {
+    "title": "Which CSS property controls the text size?",
+    "answers": ["font-style", "text-size", "font-size", "text-style"],
+    "correctIndex": 2
+  },
+  {
+    "title": "How do you make a flex container?",
+    "answers": [
+      "display: block",
+      "display: flex",
+      "position: flex",
+      "float: flex"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "title": "Which method is used to select an element in JavaScript?",
+    "answers": ["getElement", "querySelector", "selectElement", "findElement"],
+    "correctIndex": 1
+  },
+  {
+    "title": "Which keyword is used to declare a variable in JavaScript?",
+    "answers": ["var", "let", "const", "All of them"],
+    "correctIndex": 3
+  },
+  {
+    "title": "What does DOM stand for?",
+    "answers": [
+      "Document Object Model",
+      "Data Object Model",
+      "Digital Ordinance Model",
+      "Desktop Object Management"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "title": "Which method is used to store data in localStorage?",
+    "answers": [
+      "localStorage.add()",
+      "localStorage.setItem()",
+      "localStorage.push()",
+      "localStorage.save()"
+    ],
+    "correctIndex": 1
+  }
+]
